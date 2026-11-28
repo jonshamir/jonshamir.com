@@ -83,8 +83,11 @@ const features: Feature[] = [
     content: (
       <>
         <p>
-          A recipe is shared as a link that opens anywhere, with no app or
-          account needed on the other end.{" "}
+          Sending a recipe to a friend shouldn&apos;t require them to download
+          an app or sign up. A recipe is shared as a link that just opens in the
+          browser. The other person gets the full recipe - they can scale it,
+          use the timers, and save it to their own Prepbook if they have one.
+          The link stays up to date when you edit the recipe.{" "}
           <Outlink href="https://prepbook.app/s/fa3ad6b9">Try one</Outlink>
         </p>
       </>
@@ -99,12 +102,14 @@ const features: Feature[] = [
     content: (
       <>
         <p>
-          When working on the search feature for Prepbook I wanted something
-          intuitive - searching for “Italian” should bring up gnocchi, pasta and
-          pizza. Search runs on vector embeddings, so you can describe a recipe
-          the way you&apos;d remember it: an ingredient you have, a dish
-          you&apos;re in the mood for etc. It works across languages, with no
-          tags or categories to maintain.
+          When working on search I wanted something intuitive - searching for
+          “Italian” should bring up gnocchi, pasta and pizza, even if the word
+          isn&apos;t in the recipe. Prepbook has no tags or categories, so
+          search runs on vector embeddings that understand what a recipe is
+          about. You can just describe what you&apos;re looking for - an
+          ingredient you have, a dish you&apos;re in the mood for, a
+          half-remembered name. Exact words like a title or an ingredient still
+          match, and it all works across languages.
         </p>
       </>
     )
