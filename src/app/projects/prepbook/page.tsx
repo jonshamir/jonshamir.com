@@ -155,15 +155,16 @@ export default function Page() {
       <h2>And the rest</h2>
       <p>
         Prepbook shipped as a full product: App Store and Play Store, a free
-        tier and a subscription, 20 languages. A few other things I cared about:
+        tier and a subscription, 20 languages. A few other things I care about:
       </p>
       <ul>
         <li>Import from a link, a video, or a photo of a cookbook page.</li>
         <li>Offline first, with sync across devices and platforms.</li>
+        <li>Light and dark mode</li>
         <li>
-          Light and dark mode and a choice of typefaces, including{" "}
+          A selected set of typographic styles, including{" "}
           <Link href="/writing/font-edit/">
-            one I modified for this project
+            a font modified specifically for this project
           </Link>
           .
         </li>
