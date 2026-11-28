@@ -25,17 +25,18 @@ const features: Feature[] = [
       <>
         <p>
           Most recipe apps split a recipe into separate fields, which is easy
-          for a computer but annoying for the person typing. In Prepbook you
-          just write, and the structure is read from the text. The parsing is
-          layered: regular expressions and classic parsing where the text is
-          predictable, small purpose-trained neural networks, and an LLM for the
-          cases those can&apos;t resolve.
+          for a computer but annoying for the person typing. In Prepbook a
+          recipe is one document - you can write it yourself or import it from a
+          link, a video or a photo. The structure is read from the text. The
+          parsing is layered: regular expressions and classic parsing where the
+          text is predictable, small purpose-trained neural networks, and an LLM
+          for the cases those can&apos;t resolve.
         </p>
         <p>
-          The hardest part was the editor. We wanted a page that reads like a
-          finished recipe and is fully editable in place, with no separate edit
-          mode. We built a custom editor where amount chips, timers and
-          ingredient links all sit inline with the text. It also keeps a version
+          The editor was the most challenging part. We wanted a page that reads
+          like a finished recipe and is fully editable in place, with no
+          separate edit mode. The one we built has amount chips, timers and
+          ingredient links all inline with the text. It also keeps a version
           history, so you can experiment with a recipe and keep an organized
           log.
         </p>
@@ -57,12 +58,11 @@ const features: Feature[] = [
           follows in the same ratio, updating live in the text as you drag.
         </p>
         <p>
-          Other recipe apps usually show a slider or buttons - that are limited
-          or unintuitive. For Prepbook I designed a dial that inspired by
-          vintage kitchen scales: a red needle, a ring of ticks, and the amount
-          shown above it. Because a dial is circular it never runs out, you can
-          keep turning from zero up to any amount. Numbers snap as you drag, and
-          create haptic ticks on mobile devices.
+          Other recipe apps usually give you a slider or a few buttons, which
+          are limited or unintuitive. For Prepbook I designed a dial inspired by
+          vintage kitchen scales. Because a dial is circular it never runs out,
+          you can keep turning from zero up to any amount. Amounts snap as you
+          drag, with a haptic tick on phones.
         </p>
         <figure className={styles.scaleFigure}>
           <Image
@@ -99,8 +99,8 @@ const features: Feature[] = [
     content: (
       <>
         <p>
-          When working on the search feature for prepbook I wanted something
-          intuitive - searching for “Italian” should bring up gnocci, pasta and
+          When working on the search feature for Prepbook I wanted something
+          intuitive - searching for “Italian” should bring up gnocchi, pasta and
           pizza. Search runs on vector embeddings, so you can describe a recipe
           the way you&apos;d remember it: an ingredient you have, a dish
           you&apos;re in the mood for etc. It works across languages, with no
